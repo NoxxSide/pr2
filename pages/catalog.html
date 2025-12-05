@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - Цветочный салон "Флора"</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Флора</h1>
+                <p class="logo-subtitle">цветочный салон</p>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Каталог</a></li>
+                    <li><a href="order.html">Заказ</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn btn-outline">Войти</a>
+                <div class="cart-icon">
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Заголовок и фильтры -->
+            <div class="catalog-header">
+                <h2 class="page-title">Каталог товаров</h2>
+                <div class="catalog-filters">
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-filter="all">Все товары</button>
+                        <button class="filter-btn" data-filter="bouquet">Букеты</button>
+                        <button class="filter-btn" data-filter="composition">Композиции</button>
+                        <button class="filter-btn" data-filter="plant">Растения</button>
+                    </div>
+                    <div class="sort-group">
+                        <select class="sort-select">
+                            <option value="popular">По популярности</option>
+                            <option value="price-low">Сначала дешёвые</option>
+                            <option value="price-high">Сначала дорогие</option>
+                            <option value="new">Новинки</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Каталог товаров -->
+            <div class="catalog-grid">
+                <!-- Товар 1 -->
+                <div class="catalog-item" data-category="bouquet">
+                    <div class="product-image">
+                        <img src="../images/pink.jpg" alt="Розовая нежность">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Розовая нежность</h3>
+                        <p class="product-category">Букет</p>
+                        <p class="product-description">Букет из розовых роз и белых эустом. Идеален для романтических поводов.</p>
+                        <div class="product-footer">
+                            <span class="product-price">2 500 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 2 -->
+                <div class="catalog-item" data-category="bouquet">
+                    <div class="product-image">
+                        <img src="../images/sunny.jpg" alt="Солнечное настроение">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Солнечное настроение</h3>
+                        <p class="product-category">Букет</p>
+                        <p class="product-description">Яркий букет из подсолнухов и гербер. Поднимает настроение!</p>
+                        <div class="product-footer">
+                            <span class="product-price">1 800 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 3 -->
+                <div class="catalog-item" data-category="bouquet">
+                    <div class="product-image">
+                        <img src="../images/classic.jpg" alt="Классический">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Классический</h3>
+                        <p class="product-category">Букет</p>
+                        <p class="product-description">Букет из 25 красных роз. Классика для особых случаев.</p>
+                        <div class="product-footer">
+                            <span class="product-price">3 200 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 4 -->
+                <div class="catalog-item" data-category="composition">
+                    <div class="product-image">
+                        <img src="../images/spring.png" alt="Весенняя корзина">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Весенняя корзина</h3>
+                        <p class="product-category">Композиция</p>
+                        <p class="product-description">Цветочная композиция в плетёной корзине. Украсит любой интерьер.</p>
+                        <div class="product-footer">
+                            <span class="product-price">3 500 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 5 -->
+                <div class="catalog-item" data-category="composition">
+                    <div class="product-image">
+                        <img src="../images/elegant.jpg" alt="Элегантность">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Элегантность</h3>
+                        <p class="product-category">Композиция</p>
+                        <p class="product-description">Минималистичная композиция в стеклянной вазе. Для современного интерьера.</p>
+                        <div class="product-footer">
+                            <span class="product-price">4 200 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 6 -->
+                <div class="catalog-item" data-category="plant">
+                    <div class="product-image">
+                        <img src="../images/ficus.jpg" alt="Фикус Бенджамина">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Фикус Бенджамина</h3>
+                        <p class="product-category">Растение</p>
+                        <p class="product-description">Красивое комнатное дерево. Очищает воздух и украшает пространство.</p>
+                        <div class="product-footer">
+                            <span class="product-price">2 800 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 7 -->
+                <div class="catalog-item" data-category="plant">
+                    <div class="product-image">
+                        <img src="../images/orchid.jpg" alt="Орхидея Фаленопсис">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Орхидея Фаленопсис</h3>
+                        <p class="product-category">Растение</p>
+                        <p class="product-description">Нежная орхидея в горшке. Долгое цветение, простой уход.</p>
+                        <div class="product-footer">
+                            <span class="product-price">1 900 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 8 -->
+                <div class="catalog-item" data-category="bouquet">
+                    <div class="product-image">
+                        <img src="../images/breeze.jpg" alt="Летний бриз">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Летний бриз</h3>
+                        <p class="product-category">Букет</p>
+                        <p class="product-description">Свежий букет из полевых цветов. Натуральность и простота.</p>
+                        <div class="product-footer">
+                            <span class="product-price">1 500 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Товар 9 -->
+                <div class="catalog-item" data-category="composition">
+                    <div class="product-image">
+                        <img src="../images/christmas.jpg" alt="Рождественская сказка">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Рождественская сказка</h3>
+                        <p class="product-category">Композиция</p>
+                        <p class="product-description">Новогодняя композиция с хвоей, шишками и красными ягодами.</p>
+                        <div class="product-footer">
+                            <span class="product-price">3 800 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Пагинация -->
+            <div class="pagination">
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <span class="pagination-dots">...</span>
+                <button class="pagination-btn">5</button>
+                <button class="pagination-next">→</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Флора</h3>
+                    <p class="footer-text">
+                        Цветочный салон<br>
+                        г. Новосибирск<br>
+                        ул. Цветочная, 15
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Часы работы</h3>
+                    <p class="footer-text">
+                        Пн-Пт: 9:00 - 20:00<br>
+                        Сб-Вс: 10:00 - 18:00
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <p class="footer-text">
+                        +7 (383) 123-45-67<br>
+                        info@flora-nsk.ru
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 Цветочный салон "Флора". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Переключатель темы -->
+    <div class="theme-switcher">
+        <button id="theme-toggle" class="theme-btn" title="Переключить тему">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <script src="../theme.js"></script>
+</body>
+</html>

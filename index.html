@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цветочный салон "Флора"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Флора</h1>
+                <p class="logo-subtitle">цветочный салон</p>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="pages/catalog.html">Каталог</a></li>
+                    <li><a href="pages/order.html">Заказ</a></li>
+                    <li><a href="pages/about.html">О нас</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="pages/login.html" class="btn btn-outline">Войти</a>
+                <div class="cart-icon">
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Цветы, которые говорят за вас</h2>
+                <p class="hero-subtitle">Свежие букеты и композиции для особых моментов</p>
+                <a href="pages/catalog.html" class="btn btn-primary">Смотреть каталог</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/25303666.jpg" alt="Красивый букет цветов" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные категории -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Популярные категории</h2>
+            <div class="categories-grid">
+                <a href="pages/catalog.html#bouquets" class="category-card">
+                    <div class="category-image">
+                        <img src="images/bouquets.jpg" alt="Букеты">
+                    </div>
+                    <h3 class="category-title">Букеты</h3>
+                </a>
+                <a href="pages/catalog.html#compositions" class="category-card">
+                    <div class="category-image">
+                        <img src="images/compositions.jpg" alt="Композиции">
+                    </div>
+                    <h3 class="category-title">Композиции</h3>
+                </a>
+                <a href="pages/catalog.html#plants" class="category-card">
+                    <div class="category-image">
+                        <img src="images/pots.jpg" alt="Комнатные растения">
+                    </div>
+                    <h3 class="category-title">Комнатные растения</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌸</div>
+                    <h3 class="feature-title">Свежие цветы</h3>
+                    <p class="feature-text">Только свежие цветы от проверенных поставщиков</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Быстрая доставка</h3>
+                    <p class="feature-text">Доставка в день заказа по всему городу</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3 class="feature-title">Индивидуальный подход</h3>
+                    <p class="feature-text">Создаём уникальные композиции по вашему желанию</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3 class="feature-title">Доступные цены</h3>
+                    <p class="feature-text">Качественные цветы по разумной стоимости</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные товары -->
+    <section class="popular-products">
+        <div class="container">
+            <h2 class="section-title">Популярные букеты</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/pink.jpg" alt="Букет 'Розовая нежность'">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Розовая нежность</h3>
+                        <p class="product-description">Букет из роз и эустом</p>
+                        <div class="product-footer">
+                            <span class="product-price">2 500 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/sunny.jpg" alt="Букет 'Солнечное настроение'">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Солнечное настроение</h3>
+                        <p class="product-description">Яркий букет из подсолнухов</p>
+                        <div class="product-footer">
+                            <span class="product-price">1 800 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/classic.jpg" alt="Букет 'Классический'">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Классический</h3>
+                        <p class="product-description">Букет из красных роз</p>
+                        <div class="product-footer">
+                            <span class="product-price">3 200 ₽</span>
+                            <button class="btn btn-small">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Флора</h3>
+                    <p class="footer-text">
+                        Цветочный салон<br>
+                        г. Новосибирск<br>
+                        ул. Цветочная, 15
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Часы работы</h3>
+                    <p class="footer-text">
+                        Пн-Пт: 9:00 - 20:00<br>
+                        Сб-Вс: 10:00 - 18:00
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <p class="footer-text">
+                        +7 (383) 123-45-67<br>
+                        info@flora-nsk.ru
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 Цветочный салон "Флора". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Переключатель темы -->
+    <div class="theme-switcher">
+        <button id="theme-toggle" class="theme-btn" title="Переключить тему">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <script src="theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа - Цветочный салон "Флора"</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Флора</h1>
+                <p class="logo-subtitle">цветочный салон</p>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="order.html" class="active">Заказ</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="login.html" class="btn btn-outline">Войти</a>
+                <div class="cart-icon">
+                    <span class="cart-count">2</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Заголовок -->
+            <div class="order-header">
+                <h2 class="page-title">Оформление заказа</h2>
+                <p class="page-subtitle">Заполните информацию для доставки</p>
+            </div>
+
+            <!-- Основной блок оформления -->
+            <div class="order-container">
+                <!-- Левая колонка: Форма -->
+                <div class="order-form-section">
+                    <h3 class="section-title">Данные для доставки</h3>
+                    
+                    <form class="order-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Фамилия и имя *</label>
+                                <input type="text" id="name" class="form-input" placeholder="Иванов Иван" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Телефон *</label>
+                                <input type="tel" id="phone" class="form-input" placeholder="+7 (999) 123-45-67" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" class="form-input" placeholder="ivanov@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address" class="form-label">Адрес доставки *</label>
+                            <input type="text" id="address" class="form-input" placeholder="ул. Ленина, д. 15, кв. 42" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date" class="form-label">Дата доставки *</label>
+                                <input type="date" id="date" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time" class="form-label">Время доставки *</label>
+                                <select id="time" class="form-input" required>
+                                    <option value="">Выберите время</option>
+                                    <option value="10:00-12:00">10:00 - 12:00</option>
+                                    <option value="12:00-14:00">12:00 - 14:00</option>
+                                    <option value="14:00-16:00">14:00 - 16:00</option>
+                                    <option value="16:00-18:00">16:00 - 18:00</option>
+                                    <option value="18:00-20:00">18:00 - 20:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="comment" class="form-label">Комментарий к заказу</label>
+                            <textarea id="comment" class="form-input textarea" placeholder="Дополнительные пожелания, код домофона и т.д." rows="3"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" class="checkbox" checked>
+                                <span>Отправить мне чек на email</span>
+                            </label>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Правая колонка: Корзина и итоги -->
+                <div class="order-summary-section">
+                    <h3 class="section-title">Ваш заказ</h3>
+                    
+                    <!-- Корзина товаров -->
+                    <div class="cart-items">
+                        <div class="cart-item">
+                            <div class="cart-item-image">
+                                <img src="../images/pink.jpg" alt="Розовая нежность">
+                            </div>
+                            <div class="cart-item-info">
+                                <h4 class="cart-item-title">Розовая нежность</h4>
+                                <p class="cart-item-category">Букет</p>
+                                <div class="cart-item-quantity">
+                                    <button class="quantity-btn minus">-</button>
+                                    <span class="quantity">1</span>
+                                    <button class="quantity-btn plus">+</button>
+                                </div>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="price">2 500 ₽</span>
+                                <button class="remove-btn">×</button>
+                            </div>
+                        </div>
+
+                        <div class="cart-item">
+                            <div class="cart-item-image">
+                                <img src="../images/sunny.jpg" alt="Солнечное настроение">
+                            </div>
+                            <div class="cart-item-info">
+                                <h4 class="cart-item-title">Солнечное настроение</h4>
+                                <p class="cart-item-category">Букет</p>
+                                <div class="cart-item-quantity">
+                                    <button class="quantity-btn minus">-</button>
+                                    <span class="quantity">1</span>
+                                    <button class="quantity-btn plus">+</button>
+                                </div>
+                            </div>
+                            <div class="cart-item-price">
+                                <span class="price">1 800 ₽</span>
+                                <button class="remove-btn">×</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Итоги -->
+                    <div class="order-summary">
+                        <div class="summary-row">
+                            <span>Товары (2 шт.):</span>
+                            <span class="summary-value">4 300 ₽</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Доставка:</span>
+                            <span class="summary-value">500 ₽</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Итого к оплате:</span>
+                            <span class="summary-value total-price">4 800 ₽</span>
+                        </div>
+                    </div>
+
+                    <!-- Способ оплаты -->
+                    <div class="payment-methods">
+                        <h4 class="payment-title">Способ оплаты</h4>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card" checked>
+                                <span class="payment-label">Онлайн картой</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cash">
+                                <span class="payment-label">Наличными курьеру</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Кнопка оформления -->
+                    <div class="order-actions">
+                        <button class="btn btn-primary btn-large btn-block">Оформить заказ</button>
+                        <p class="order-note">Нажимая кнопку, вы соглашаетесь с условиями обработки персональных данных</p>
+                    </div>
+
+                    <!-- Информация о доставке -->
+                    <div class="delivery-info">
+                        <h4 class="info-title">Информация о доставке</h4>
+                        <ul class="info-list">
+                            <li>Доставка в день заказа при оформлении до 16:00</li>
+                            <li>Бесплатная доставка при заказе от 5000 ₽</li>
+                            <li>Возможен самовывоз из нашего салона</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Флора</h3>
+                    <p class="footer-text">
+                        Цветочный салон<br>
+                        г. Новосибирск<br>
+                        ул. Цветочная, 15
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Часы работы</h3>
+                    <p class="footer-text">
+                        Пн-Пт: 9:00 - 20:00<br>
+                        Сб-Вс: 10:00 - 18:00
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <p class="footer-text">
+                        +7 (383) 123-45-67<br>
+                        info@flora-nsk.ru
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 Цветочный салон "Флора". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Переключатель темы -->
+    <div class="theme-switcher">
+        <button id="theme-toggle" class="theme-btn" title="Переключить тему">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <script src="../theme.js"></script>
+</body>
+</html>
